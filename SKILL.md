@@ -47,6 +47,29 @@ allowed-tools: Read, Write, Edit, Bash
 
 当用户要求查看已生成的 Skill 时，执行下方“管理操作”里的列出命令。
 
+### Avy fork：brainstorm / 個人化優化觸發
+
+本 fork 針對 Avy 的使用習慣保留一個可選 overlay。當使用者說以下任一內容時，不要立刻進入一般人物蒸餾流程，而是先進入 `brainstorm optimizer`：
+
+- `brainstorm`
+- `brainstome`（常見拼字）
+- `幫我想優化`
+- `依照我的使用習慣優化`
+- `fork 後怎麼改`
+- `Hermes-first / AI team / Obsidian / 成本路由` 相關需求
+
+執行方式：讀取 `prompts/avy_brainstorm_optimizer.md`，依其格式先輸出「快修版 / 產品化版 / 野心版」三層方案。只有當使用者明確選定方案或要求直接修改 repo 時，才進一步改 prompt、工具或 Skill 產物。
+
+Avy overlay 的固定偏好：
+
+1. 中文互動預設使用台灣正體中文與務實口吻。
+2. Hermes 是 manager/router/memory/dashboard 的主入口。
+3. 一般任務先用低成本路由；深度策略、架構、brainstorm、複雜規劃才升級高成本模型。
+4. 實作交給 Codex；review 或長上下文比對可交給 Gemini；深度思考可升級 Opus。
+5. 新專案、商業模式、重大 refactor 前，先查 web/GitHub 是否已有可 fork 或可借鏡的專案。
+6. 知識、文章、想法預設整理到 iCloud Obsidian vault `aa`。
+7. 會議逐字稿、SRT、影片轉文字是重要資料來源，可用於 colleague / relationship / celebrity 蒸餾。
+
 ---
 
 ## 工具使用规则

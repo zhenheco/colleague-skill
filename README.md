@@ -109,7 +109,9 @@ Each family has its own prompt pipeline, source-collection strategy, and generat
 
 ### 3️⃣ More Agent hosts
 
-The old version only ran in Claude Code. Now it's cross-host across four:
+The old version only ran in Claude Code. Now it's cross-host across four.
+
+Compatible hosts: Claude Code, Hermes Agent, OpenClaw, Codex.
 
 | Host | Description |
 |------|-------------|
@@ -118,7 +120,13 @@ The old version only ran in Claude Code. Now it's cross-host across four:
 | 🔵 **OpenClaw** | Fully compatible |
 | ⚫ **Codex** | Invoke by skill name |
 
-Generated character Skills can also be one-command installed into any host.
+Generated character Skills can also be one-command installed into any host:
+
+```bash
+python3 tools/install_claude_generated_skill.py --skill-dir skills/{character}/{slug} --force
+python3 tools/install_openclaw_generated_skill.py --skill-dir skills/{character}/{slug} --force
+python3 tools/install_codex_generated_skill.py --skill-dir skills/{character}/{slug} --force
+```
 
 ---
 
@@ -327,9 +335,9 @@ dot-skill/
 │   ├── skill_writer.py             #   [shared] skill file management
 │   └── version_manager.py          #   [shared] version archive & rollback
 ├── skills/                         # generated Skills (gitignored)
-│   ├── colleague/                  #   colleagues
-│   ├── relationship/               #   close relationships
-│   └── celebrity/                  #   public figures
+│   ├── colleague/                  #   colleagues (./skills/colleague)
+│   ├── relationship/               #   close relationships (./skills/relationship)
+│   └── celebrity/                  #   public figures (./skills/celebrity)
 ├── docs/PRD.md
 ├── requirements.txt
 └── LICENSE
